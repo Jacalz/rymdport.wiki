@@ -1,4 +1,4 @@
-Systems with the compile-time requirements satisfied can build the project using `go build` in the project root:
+Systems with the [compile-time requirements](https://developer.fyne.io/started/) satisfied can build the project using `go build` in the project root:
 ```bash
 go build
 ```
