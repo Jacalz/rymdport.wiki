@@ -1,0 +1,1 @@
+This page contains information about how to use keyboard shortcuts in Rymdport to be more productive.
