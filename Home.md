@@ -2,6 +2,7 @@ Welcome to the rymdport wiki! This page contains useful information about Rymdpo
 
 ## Users
 
+- [Installing](https://github.com/Jacalz/rymdport/wiki/Installing)
 - [Keyboard Shortcuts](https://github.com/Jacalz/rymdport/wiki/Keyboard-shortcuts)
 
 ## Development
