@@ -7,6 +7,7 @@ The `make` command can also be used if installed:
 ```bash
 make
 ```
+Just typing `make` is the same as running `make build`. Release binaries can be built by running `make release` (trims debug info).
 
 These two ways of compiling do not include any special metadata required for some platforms.
 Windows and macOS developers might want to look at the `With metadata` section further below.
@@ -33,10 +34,11 @@ fyne build -release
 It is possible to pass build tags to the Go compiler to allow it to compile different sets of files.
 These flags can be set by passing `-tags` followed by the tag or tags. Below is a table of the tags that are supported by Rymdport:
 
-| Tag     | Description                                                                                                                             |
-|---------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| release | Enables release mode compilation. This enables automatic update checking on startup.                                                    |
-| gles    | Force use of embedded OpenGL (GLES) instead of full OpenGL. This is normally controlled by the target device and is usually not needed. |
+| Tag      | Description                                                                                                                             |
+|----------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| release  | Enables release mode compilation. This enables automatic update checking on startup.                                                    |
+| gles     | Force use of embedded OpenGL (GLES) instead of full OpenGL. This is normally controlled by the target device and is usually not needed. |
+| no_emoji | Removes support for displaying emojis in text fields. Makes binaries a few megabytes smaller. |
 
 ## Ldflags
 
