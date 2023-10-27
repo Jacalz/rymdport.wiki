@@ -2,9 +2,12 @@ Rymdport uses the [magic-wormhole](https://github.com/magic-wormhole/magic-wormh
 
 ## Graphical
 
-- [Warp](https://apps.gnome.org/en-GB/app/app.drey.Warp/)
+- [Warp](https://apps.gnome.org/en-GB/app/app.drey.Warp/) (Linux)
 - [Wormhole](https://play.google.com/store/apps/details?id=eu.heili.wormhole) (Android)
-- [wormhole-william-mobile](https://github.com/psanford/wormhole-william-mobile)
+- [wormhole-william-mobile](https://github.com/psanford/wormhole-william-mobile) (Android)
+- [Winden](https://winden.app/) (Website) [1]
+- [Destiny](https://github.com/LeastAuthority/destiny#installation) (Android and iOS) [1]
+- [Mobile Wormhole](https://github.com/pavelsof/mobile-wormhole#wormhole) (Android) [2]
 
 ## Command line
 
@@ -15,3 +18,8 @@ Rymdport uses the [magic-wormhole](https://github.com/magic-wormhole/magic-wormh
 ## Clients with QR code scanning
 
 - [Wormhole](https://play.google.com/store/apps/details?id=eu.heili.wormhole) (Android)
+
+## Notes:
+
+[1] Requires changing the `Rendezvous URL` and `Transit Relay Address` in the advanced settings. See https://github.com/Jacalz/rymdport/issues/125.
+[2] Not recommended. Seemingly unmaintained.
