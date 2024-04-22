@@ -1,4 +1,4 @@
-Rymdport compiles into a statically linked binary with no explicit runtime dependencies. Compiling requires a [Go](https://go.dev/) compiler (version 1.19 or later is required) and the [prerequisites for Fyne](https://developer.fyne.io/started/).
+Rymdport compiles into a statically linked binary with no explicit runtime dependencies. Compiling requires a [Go](https://go.dev/) compiler (version 1.19 or later is required) and the [prerequisites for Fyne](https://developer.fyne.io/started/). See the [Compiling](https://github.com/Jacalz/rymdport/wiki/Compiling) wiki page for more notes about compilation.
 
 ## Graphics driver
 
