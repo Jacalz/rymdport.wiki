@@ -14,6 +14,10 @@ Some graphics chipsets in old Intel processors experience problems with this due
 
 If you have installed the latest driver but the issue persists, then the solution is to put the [Mesa3D DLL](https://fdossena.com/?p=mesa/index.frag) next to the Rymdport binary to make it load a more mature software renderer.
 
+#### Virtual Machines
+
+Another issue that comes up on Windows quite often is that many virtual machines have graphics acceleration turned off by default and only use software rendering. As noted above, the software rendering driver on Windows does not support OpenGL 2.1 and the application fails to launch because of this. The solution is to enable 3D acceleration in the virtual machine settings.
+
 ## Operating Systems
 
 The following operating systems are supported:
