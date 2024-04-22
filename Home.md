@@ -5,7 +5,7 @@ Welcome to the rymdport wiki! This page contains useful information about Rymdpo
 - [Installing](https://github.com/Jacalz/rymdport/wiki/Installing)
 - [Supported Clients](https://github.com/Jacalz/rymdport/wiki/Supported-clients)
 - [Keyboard Shortcuts](https://github.com/Jacalz/rymdport/wiki/Keyboard-shortcuts)
-- [Requiements](https://github.com/Jacalz/rymdport/wiki/Requirements)
+- [Requirements](https://github.com/Jacalz/rymdport/wiki/Requirements)
 
 ## Development
 
