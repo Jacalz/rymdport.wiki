@@ -1,0 +1,1 @@
+This page aims to gather a list of frequently asked questions and their answers.
