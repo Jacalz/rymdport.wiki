@@ -1,4 +1,15 @@
-Rymdport compiles into a statically linked binary with no explicit runtime dependencies. Compiling requires a [Go](https://go.dev/) compiler (version 1.19 or later is required) and the [prerequisites for Fyne](https://developer.fyne.io/started/). See the [Compiling](https://github.com/Jacalz/rymdport/wiki/Compiling) wiki page for more notes about compilation.
+Rymdport compiles into a statically linked binary with no explicit runtime dependencies. Compiling requires a [Go](https://go.dev/) compiler (version 1.21 or later is required) and the [prerequisites for Fyne](https://developer.fyne.io/started/). See the [Compiling](https://github.com/Jacalz/rymdport/wiki/Compiling) wiki page for more notes about compilation.
+
+## Operating Systems
+
+The operating systems listed below are supported (with minimum version for release binaries given in parenthesis). Specific versions that are supported vary depending on which Go version is used to compile Rymdport (see above or `go.mod`).
+
+- Linux (at least kernel 2.6.32)
+- macOS (at least macOS 11 Big Sur)
+- Windows (at least Windows 10 or Windows Server 2016)
+- FreeBSD (at least 14.2 or later)
+- NetBSD
+- OpenBSD
 
 ## Graphics driver
 
@@ -25,14 +36,3 @@ If you have installed the latest driver but the issue persists, then the solutio
 #### Virtual machines
 
 Another issue that comes up on Windows quite often is that many virtual machines have graphics acceleration turned off by default and only use software rendering. As noted above, the software rendering driver on Windows does not support OpenGL 2.1 and the application fails to launch because of this. The solution is usually to enable 3D acceleration in the virtual machine settings. As explained above, you can also put the [Mesa3D DLL](https://fdossena.com/?p=mesa/index.frag) next to the Rymdport binary to make it load a more mature software renderer.
-
-## Operating Systems
-
-The operating systems listed below are supported. Specific versions that are supported vary depending on which Go version is used to compile  Rymdport. The oldes supported compiler version is currently Go 1.19.
-
-- Linux
-- macOS
-- Windows
-- FreeBSD
-- NetBSD
-- OpenBSD
