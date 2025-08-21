@@ -37,8 +37,11 @@ These flags can be set by passing `-tags` followed by the tag or tags. Below is 
 | Tag      | Description                                                                                                                             |
 |----------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | release  | Enables release mode compilation. This enables automatic update checking on startup.                                                    |
+| flatpak  | Use XDG Desktop Portals to communicate with the system. Useful for Flatpak or other sandboxed distribution methods on Linux. | 
 | gles     | Force use of embedded OpenGL (GLES) instead of full OpenGL. This is normally controlled by the target device and is usually not needed. |
+| migrated_fynedo | This tells the widget toolkit to use the new threading model for better performance. Only needed if not building using `fyne` tooling. |
 | no_emoji | Removes support for displaying emojis in text fields. Makes binaries a few megabytes smaller. |
+| no_metadata | Disables runtime loading of metadata. Only needed if not building using `fyne` tooling and then running the binary outside of the repository root. |
 
 ## Ldflags
 
